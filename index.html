@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Çelikbıçak Lab</title>
+<meta name="description" content="Çelikbıçak Lab (Celikbicak Lab), Biophysical Chemistry Research Group, Hacettepe Üniversitesi Kimya Bölümü: antimikrobiyal peptitler, proteomik, metabolomik ve fonksiyonel malzemeler. Peptides, omics and functional materials at Hacettepe University.">
+<meta property="og:title" content="Çelikbıçak Lab | Biophysical Chemistry Research Group">
+<meta property="og:description" content="Peptides, omics and functional materials at Hacettepe University, Ankara.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23a3132b'/%3E%3Cpath d='M4 26h24M8 26V17M13 26V11M18 26V5M23 26V14' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171112);--ink:light-dark(#1d1416,#f3eaeb);--mut:light-dark(#66575a,#b9a7aa);--soft:light-dark(#f6eeee,#241a1c);--line:light-dark(#dccfd1,#433336);--red:light-dark(#a3132b,#6b0f20);--link:light-dark(#a3132b,#ff9aa8);--peach:#ffc9b8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}p{margin:0;max-width:66ch}a{color:var(--link)}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+:focus-visible{outline:3px solid var(--peach);outline-offset:3px}
+html[lang=tr] body [lang=en],html[lang=en] body [lang=tr]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff;padding:18px max(5vw,16px) 0}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+.top b{font:700 20px "Red Hat Display",sans-serif;margin-right:auto}
+.top b small{display:block;font:400 14px/1.3 "Red Hat Text",sans-serif}
+.top nav{display:flex;flex-wrap:wrap;gap:0 20px}
+.top nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#lang{font:500 15px "Red Hat Text",sans-serif;color:#fff;background:none;border:1.5px solid #fff;border-radius:6px;min-height:44px;padding:0 16px;cursor:pointer}
+#lang:hover{background:#fff;color:#a3132b}
+.lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding:clamp(32px,5vw,64px) 0 28px}
+.lead h1{font-size:clamp(34px,5vw,52px);line-height:1.05}
+.lead p{font-size:17.5px}
+#spec{display:block;width:100%;height:clamp(270px,36vw,400px)}
+#spec text{font-family:"Red Hat Text",sans-serif;fill:#fff}
+.cap{font-size:13.5px;padding:8px 0 18px;max-width:none;color:#ffe9e4}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.top nav{order:3;width:100%;gap:0 16px;font-size:15px}}
+</style>
+<header class="hero" id="top"><div class="in">
+<div class="top"><b>Çelikbıçak Lab<small><span lang="tr">Biyofizikokimya Araştırma Grubu</span><span lang="en">Biophysical Chemistry Research Group</span></small></b>
+<nav aria-label="Menü / Menu">
+<a href="#research"><span lang="tr">Araştırma</span><span lang="en">Research</span></a>
+<a href="#team"><span lang="tr">Ekip</span><span lang="en">Team</span></a>
+<a href="#publications"><span lang="tr">Yayınlar</span><span lang="en">Publications</span></a>
+<a href="#projects"><span lang="tr">Projeler</span><span lang="en">Projects</span></a>
+<a href="#contact"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+</nav>
+<button id="lang" type="button"><span lang="tr">English</span><span lang="en">Türkçe</span></button></div>
+<div class="lead">
+<h1><span lang="tr">Peptitleri tasarlıyor, molekülleri kütleleriyle okuyoruz</span><span lang="en">We design peptides and read molecules by their mass</span></h1>
+<p><span lang="tr">Hacettepe Üniversitesi Kimya Bölümü'nde, Prof. Dr. Ömür Çelikbıçak yürütücülüğündeki Biyofizikokimya Araştırma Grubu'yuz. Antimikrobiyal peptitler, omik teknolojiler ve fonksiyonel malzemeler üzerine çalışıyoruz.</span><span lang="en">We are the Biophysical Chemistry Research Group in the Department of Chemistry at Hacettepe University, led by Prof. Dr. Ömür Çelikbıçak. We work on antimicrobial peptides, omics technologies and functional materials.</span></p>
+</div>
+<svg id="spec" role="img" aria-label="LVNELTEFAK MS/MS"></svg>
+<p class="cap"><span lang="tr">LVNELTEFAK peptidinin kuramsal MS/MS spektrumu. Uzun çizgiler y, kısa çizgiler b iyonları; m/z değerleri hesaplanmıştır, şiddetler temsilîdir.</span><span lang="en">Theoretical MS/MS spectrum of the peptide LVNELTEFAK. Tall lines are y ions, short lines b ions; m/z values are calculated, intensities are schematic.</span></p>
+</div></header>
+
+<main>
+<style>
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:36px}
+.topics h3{font-size:23px;margin-bottom:8px}
+.tools{background:var(--soft)}
+.tools .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 56px;align-items:start}
+.tools h2{font-size:28px}
+.tools ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px;font:700 21px "Red Hat Display",sans-serif;color:var(--link)}
+@media(max-width:700px){.topics,.tools .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research"><div class="in">
+<h2><span lang="tr">Araştırma konuları</span><span lang="en">Research</span></h2>
+<div class="topics">
+<article><h3><span lang="tr">Antimikrobiyal peptitler</span><span lang="en">Antimicrobial peptides</span></h3>
+<p lang="tr">Antibiyotik direncine karşı yeni peptit dizileri tasarlıyor, katı faz yöntemiyle sentezliyor ve bakteriler üzerindeki etkilerini inceliyoruz. İnsan hücreleriyle uyumları da değerlendirmenin parçası.</p>
+<p lang="en">We design new peptide sequences against antimicrobial resistance, make them by solid-phase synthesis and study how they act on bacteria. Their compatibility with human cells is part of the evaluation.</p></article>
+<article><h3><span lang="tr">Proteomik ve peptidomik</span><span lang="en">Proteomics and peptidomics</span></h3>
+<p lang="tr">Serum, plazma ve gıda örneklerindeki protein ve peptitleri LC-MS/MS ile tanımlıyoruz. Klinik araştırma gruplarıyla hastalık ve antrenmana bağlı değişimleri birlikte araştırıyoruz.</p>
+<p lang="en">We identify proteins and peptides in serum, plasma and food samples by LC-MS/MS. With clinical research groups we look at changes linked to disease and to athletic training.</p></article>
+<article><h3><span lang="tr">Metabolomik ve gıda analizi</span><span lang="en">Metabolomics and foodomics</span></h3>
+<p lang="tr">Başta Türkiye'nin monofloral balları olmak üzere doğal ürünlerin kimyasal parmak izini GC-MS ve LC-MS temelli yöntemlerle çıkarıyoruz.</p>
+<p lang="en">We chart the chemical fingerprint of natural products, above all the monofloral honeys of Türkiye, with GC-MS and LC-MS based methods.</p></article>
+<article><h3><span lang="tr">Fonksiyonel malzemeler</span><span lang="en">Functional materials</span></h3>
+<p lang="tr">Fosfopeptit zenginleştirme için gözenekli mikroküreler ve kolonlar, enzim tutuklama için manyetik taşıyıcılar ve biyosidal etkili akıllı malzemeler geliştiriyoruz.</p>
+<p lang="en">We develop porous microspheres and columns for phosphopeptide enrichment, magnetic supports for enzyme immobilisation, and smart materials with biocidal action.</p></article>
+</div></div></section>
+
+<section class="band tools"><div class="in">
+<h2><span lang="tr">Kullandığımız cihazlar</span><span lang="en">Instruments we use</span></h2>
+<div><p lang="tr">Ölçümlerimizde Hacettepe Üniversitesi İleri Teknolojiler Uygulama ve Araştırma Merkezi'nin (HÜNİTEK) cihaz altyapısından da yararlanıyoruz.</p>
+<p lang="en">Our measurements also draw on the instruments of HÜNİTEK, Hacettepe University's Advanced Technologies Application and Research Center.</p>
+<ul><li>timsTOF</li><li>QTOF</li><li>MALDI-TOF MS</li><li>GC-MS</li><li>HPLC</li></ul></div>
+</div></section>
+
+<style>
+.pi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px 56px;margin:36px 0;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.pi h3{font-size:28px;margin-bottom:6px}.pi p+p{margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}.links a{min-height:44px;display:inline-flex;align-items:center}
+.ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.ppl h3{font-size:16px;color:var(--mut);font-weight:500;margin-bottom:10px}
+.ppl ul{list-style:none;margin:0;padding:0;font:700 21px/1.55 "Red Hat Display",sans-serif}
+@media(max-width:700px){.pi,.ppl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="team"><div class="in">
+<h2><span lang="tr">Ekip</span><span lang="en">Team</span></h2>
+<div class="pi"><div><h3>Prof. Dr. Ömür Çelikbıçak</h3><p><span lang="tr">Grup yürütücüsü</span><span lang="en">Principal investigator</span></p></div>
+<div><p lang="tr">Hacettepe Üniversitesi Fen Fakültesi Kimya Bölümü, Fizikokimya Anabilim Dalı öğretim üyesi ve HÜNİTEK müdürü. Antimikrobiyal peptitler, proteomik, metabolomik ve ileri analitik cihazlar üzerine çalışıyor.</p>
+<p lang="en">Faculty member in the Physical Chemistry Division, Department of Chemistry, Faculty of Science, Hacettepe University, and director of HÜNİTEK. His work covers antimicrobial peptides, proteomics, metabolomics and advanced analytical instrumentation.</p>
+<div class="links"><a href="https://orcid.org/0000-0003-2683-0312">ORCID</a><a href="https://avesis.hacettepe.edu.tr/omurce">AVESİS</a></div></div></div>
+<div class="ppl">
+<div><h3><span lang="tr">Doktora öğrencileri</span><span lang="en">PhD students</span></h3><ul><li>Selinay Özel</li><li>Neslihan Zencirci</li><li>Malik Oğuz Arslanoğlu</li></ul></div>
+<div><h3><span lang="tr">Yüksek lisans öğrencileri</span><span lang="en">MSc students</span></h3><ul><li>Gaye Akbulut</li><li>Hümeyra Günay</li></ul></div>
+<div><h3><span lang="tr">Lisans öğrencileri</span><span lang="en">Undergraduate students</span></h3><ul><li>Esmanur İleri</li><li>İlker Karahasanoğlu</li><li>Rana Moğulkoç</li></ul></div>
+</div></div></section>
+
+<style>
+#publications{background:var(--soft)}
+#pubs{list-style:none;margin:32px 0 0;padding:0}
+#pubs li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+#pubs time{font:700 22px/1.3 "Red Hat Display",sans-serif;color:var(--link)}
+#pubs a{font-weight:700;font-size:17.5px;line-height:1.4;color:var(--ink);text-decoration-color:var(--link);text-underline-offset:4px}
+#pubs p{max-width:85ch;font-size:15px;color:var(--mut);margin-top:4px}#pubs p b{color:var(--ink)}
+.src{margin-top:20px;font-size:15px;max-width:none}
+@media(max-width:600px){#pubs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="publications"><div class="in">
+<h2><span lang="tr">Seçilmiş yayınlar</span><span lang="en">Selected publications</span></h2>
+<ol id="pubs"></ol>
+<p class="src"><span lang="tr">Künyeler PubMed kayıtlarından alınmıştır. Tüm yayınlar için <a href="https://avesis.hacettepe.edu.tr/omurce">AVESİS profiline</a> bakabilirsiniz.</span><span lang="en">Records are taken from PubMed. The full list is on the <a href="https://avesis.hacettepe.edu.tr/omurce">AVESİS profile</a>.</span></p>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px;margin-top:32px}
+.proj h3{font-size:21px;margin-bottom:6px}
+.proj ul{list-style:none;margin:0;padding:0}.proj li{padding:14px 0;border-top:1px solid var(--line)}
+.proj small{display:block;font-size:14.5px;color:var(--mut)}
+@media(max-width:700px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects"><div class="in">
+<h2><span lang="tr">Projeler</span><span lang="en">Projects</span></h2>
+<div class="proj">
+<div><h3><span lang="tr">Süren</span><span lang="en">Ongoing</span></h3><ul>
+<li><span lang="tr">Biyosidal etkili akıllı malzeme ve ürünlerin geliştirilmesi</span><span lang="en">Development of smart materials and products with biocidal effects</span><small><span lang="tr">TÜBİTAK 2244 Sanayi Doktora Programı</span><span lang="en">TÜBİTAK 2244 Industrial PhD Program</span></small></li>
+</ul></div>
+<div><h3><span lang="tr">Tamamlanan</span><span lang="en">Completed</span></h3><ul>
+<li><span lang="tr">Türkiye'deki monofloral balların proteomik ve metabolomik incelenmesi</span><span lang="en">Proteomic and metabolomic study of monofloral honeys of Türkiye</span><small>TÜBİTAK 1001</small></li>
+<li><span lang="tr">Kanatlı ürünlerinde Salmonella ile mücadele için peptit temelli antibakteriyel ürün</span><span lang="en">Peptide-based antibacterial product against Salmonella in poultry products</span><small>TÜBİTAK TEYDEB</small></li>
+<li><span lang="tr">Geniş spektrumlu nanoteknolojik biyosidal ürün</span><span lang="en">Broad-spectrum nanotechnology-based biocidal product</span><small>TÜBİTAK TEYDEB</small></li>
+<li><span lang="tr">Gıdalarda biyojen aminler için kütle spektrometrisi yöntemleri ve kitleri</span><span lang="en">Mass spectrometry methods and kits for biogenic amines in food</span><small>Hacettepe BAP</small></li>
+</ul></div></div></div></section>
+
+<style>
+#contact{background:var(--red);color:#fff}#contact a{color:#fff}
+#contact .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+#contact h2{margin-bottom:16px}#contact address{font-style:normal}
+.mail{display:inline-block;font:700 clamp(19px,2.6vw,26px) "Red Hat Display",sans-serif;margin-top:16px;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);font-size:14.5px;color:var(--mut)}footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+@media(max-width:700px){#contact .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="in">
+<div><h2><span lang="tr">Bize katılın</span><span lang="en">Join us</span></h2>
+<p lang="tr">Lisans araştırması, yüksek lisans veya doktora için grubumuzla ilgileniyorsanız özgeçmişinizi ve hangi konuda çalışmak istediğinizi anlatan kısa bir e-posta gönderin. İş birliği önerilerine de açığız.</p>
+<p lang="en">If you are interested in undergraduate research, an MSc or a PhD with us, send your CV and a short e-mail about the topic you would like to work on. We also welcome proposals for collaboration.</p></div>
+<div><h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
+<address><span lang="tr">Hacettepe Üniversitesi, Fen Fakültesi<br>Kimya Bölümü, Fizikokimya Anabilim Dalı<br>06800 Beytepe, Ankara</span><span lang="en">Hacettepe University, Faculty of Science<br>Department of Chemistry, Physical Chemistry Division<br>06800 Beytepe, Ankara, Türkiye</span></address>
+<a class="mail" href="mailto:omurce@hacettepe.edu.tr">omurce@hacettepe.edu.tr</a></div>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 Çelikbıçak Lab, <span lang="tr">Biyofizikokimya Araştırma Grubu</span><span lang="en">Biophysical Chemistry Research Group</span></span><a href="#top"><span lang="tr">Başa dön</span><span lang="en">Back to top</span></a></div></footer>
+
+<script>
+{
+const root=document.documentElement;
+const setLang=l=>{root.lang=l;try{localStorage.setItem('lang',l)}catch(e){}};
+let first='tr';try{first=localStorage.getItem('lang')||'tr'}catch(e){}
+if(location.hash==='#en')first='en';
+if(first==='en')root.lang='en';
+document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==='tr'?'en':'tr'));
+
+// Yayın eklemek için bu listenin başına yeni bir satır ekleyin: [yıl, başlık, yazarlar, dergi, DOI]
+const pubs=[
+[2026,'An aptamer-guided flow-cytometric biosensor for simultaneous sizing and polymer identification of nanoplastics','Eligul H, Kavruk M, Dursun AD, Demirel DS, Celikbicak O, Bayramoglu G, Arica MY, Ozalp VC','Biosensors & Bioelectronics, 313, 119167','10.1016/j.bios.2026.119167'],
+[2026,'Development and Biological Evaluation of FL18-Based Novel Antimicrobial Peptide Constructs Against Bacterial Pathogens','Zencirci N, Kılıç B, Akbal Vural Ö, Koşarsoy Ağçeli G, Karaaslan C, Çelikbıçak Ö','ACS Omega, 11(33), 49924-49937','10.1021/acsomega.6c04833'],
+[2026,'Adaptations to endurance vs strength training in elite athletes revealed by serum proteomics','Kiliç HB, Şardan Ekiz M, Akin S, Çelikbiçak Ö, Tokgözoğlu L, Kocaefe YÇ','Journal of Science and Medicine in Sport, 29(9), 1024-1033','10.1016/j.jsams.2026.02.004'],
+[2026,'Immobilization Agaricus bisporus laccase via covalent attachment and metal chelate interaction: removal of reactive brown-10 dye','Bayramoglu G, Celikbicak O, Arica MY','Biodegradation, 37(4)','10.1007/s10532-026-10344-4'],
+[2026,'Peptidomic Characterization of < 3 kDa Peptides from Milk Fermented by Lactic Acid Bacteria: Sequence-Based Antimicrobial Prediction and In Vitro Immuno-Oncological Evaluation','Öztürk Hİ, Kiran F, Ekiz MŞ, Çelikbıçak Ö, Ozturkoglu-Budak S','Probiotics and Antimicrobial Proteins, 18(6), 7778-7800','10.1007/s12602-026-10958-3'],
+[2024,'Evaluation of antioxidant, antimicrobial, and bioactive properties and peptide sequence composition of Malatya apricot kernels','Aydın ÇM, Çelikbıçak Ö, Hayaloğlu AA','Journal of the Science of Food and Agriculture, 104(13), 8022-8036','10.1002/jsfa.13632'],
+[2023,'Plasma Proteomic Analysis Reveals the Potential Role of Lectin and Alternative Complement Pathways in IgA Vasculitis Pathogenesis','Demir S, Yet I, Sardan Ekiz M, Sag E, Bilginer Y, Celikbicak O, Lay I, Ozen S','Diagnostics, 13(10), 1729','10.3390/diagnostics13101729'],
+[2022,'Immobilization of Candida rugosa lipase on magnetic chitosan beads and application in flavor esters synthesis','Bayramoglu G, Celikbicak O, Kilic M, Arica MY','Food Chemistry, 366, 130699','10.1016/j.foodchem.2021.130699'],
+[2020,'Following hybridization on sensor/array platforms by using SPR, elipsometer and MALDI-MS','Çelikbıçak Ö, Hamaloğlu KÖ, Salih B, Pişkin E','Nucleosides, Nucleotides & Nucleic Acids, 39(7), 1057-1072','10.1080/15257770.2020.1750635'],
+[2019,'Ti (IV) attached-phosphonic acid functionalized capillary monolith as a stationary phase for in-syringe-type fast and robust enrichment of phosphopeptides','Salimi K, Kip Ç, Çelikbıçak Ö, Usta DD, Pınar A, Salih B, Tuncel A','Biomedical Chromatography, 33(6), e4488','10.1002/bmc.4488'],
+[2017,'Highly selective enrichment of phosphopeptides by titanium (IV) attached monodisperse-porous poly(vinylphosphonic acid-co-ethylene dimethacrylate) microspheres','Salimi K, Usta DD, Çelikbıçak Ö, Pınar A, Salih B, Tuncel A','Journal of Chromatography A, 1496, 9-19','10.1016/j.chroma.2017.03.052'],
+[2017,'Ti(IV) carrying polydopamine-coated, monodisperse-porous SiO₂ microspheres with stable magnetic properties for highly selective enrichment of phosphopeptides','Salimi K, Usta DD, Çelikbıçak Ö, Pinar A, Salih B, Tuncel A','Colloids and Surfaces B: Biointerfaces, 153, 280-290','10.1016/j.colsurfb.2017.02.028']
+];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+document.getElementById('pubs').innerHTML=pubs.map(([y,t,a,j,d])=>`<li><time>${y}</time><div><a href="https://doi.org/${d}">${esc(t)}</a><p>${esc(a).replace(/([ÇC]elikb[ıi][çc]ak [ÖO]|Zencirci N)/g,'<b>$1</b>')}</p><p>${esc(j)}. doi:${d}</p></div></li>`).join('');
+
+const seq='LVNELTEFAK',m={L:113.08406,V:99.06841,N:114.04293,E:129.04259,T:101.04768,F:147.06841,A:71.03711,K:128.09496};
+const sum=s=>[...s].reduce((t,c)=>t+m[c],0),P=1.00728,W=18.01056;
+const yI=[.42,.3,.5,.62,.74,.9,1,.8,.46],bI=[0,.3,.2,.24,.16,.2,.13,.11,.09];
+const y=yI.map((h,i)=>({n:i+1,mz:sum(seq.slice(-(i+1)))+W+P,h})),b=bI.map((h,i)=>({n:i+1,mz:sum(seq.slice(0,i+1))+P,h})).slice(1);
+const svg=document.getElementById('spec');
+const draw=()=>{
+ const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
+ const x=v=>10+(v-90)/(1120-90)*(w-26),base=h-28,top=78,Y=v=>base-v*(base-top),small=w<620;
+ svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ let s='';
+ for(let t=200;t<=1000;t+=200)s+=`<text x="${x(t)}" y="${h-7}" font-size="13" text-anchor="middle">${t}</text><path d="M${x(t)} ${base}v6" stroke="#fff"/>`;
+ s+=`<text x="${w-2}" y="${h-7}" font-size="13" text-anchor="end">m/z</text>`;
+ b.forEach(p=>s+=`<path d="M${x(p.mz)} ${base}V${Y(p.h)}" stroke="#ffc9b8" stroke-width="${small?2:3}"/>`);
+ y.forEach(p=>{s+=`<path d="M${x(p.mz)} ${base}V${Y(p.h)}" stroke="#fff" stroke-width="${small?3:5}"/><text x="${x(p.mz)}" y="${Y(p.h)-8}" font-size="${small?13:14}" text-anchor="middle">${small?'y'+p.n:p.mz.toFixed(2)}</text>`});
+ // dizi merdiveni: ardışık y iyonları arasındaki fark bir amino asittir
+ const r=[...seq].reverse();
+ s+=`<path d="M${x(y[0].mz)} 40H${x(y[8].mz)}" stroke="#fff" stroke-width="1.5"/>`;
+ y.forEach((p,i)=>{s+=`<path d="M${x(p.mz)} 34v12" stroke="#fff" stroke-width="1.5"/>`;if(i)s+=`<text x="${(x(p.mz)+x(y[i-1].mz))/2}" y="27" font-size="${small?19:27}" font-weight="700" text-anchor="middle">${r[i]}</text>`});
+ s+=`<path d="M0 ${base}H${w}" stroke="#fff" stroke-width="1.5"/>`;
+ svg.innerHTML=s;
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+</script>
+</body>
+</html>
